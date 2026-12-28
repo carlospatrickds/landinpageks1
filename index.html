@@ -1,0 +1,1073 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kariny Silva | Psicóloga Clínica — CRP-PE 02/26089</title>
+  <meta name="description" content="Psicoterapia on-line com abordagem em Terapia Cognitivo-Comportamental (TCC) para adolescentes e adultos. Agende sua sessão com Kariny Silva (CRP-PE 02/26089)." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Kariny Silva | Psicóloga Clínica — CRP-PE 02/26089" />
+  <meta property="og:description" content="Psicoterapia on-line em TCC para adolescentes e adultos. Terapia on-line para lidar com a ansiedade e as emoções com mais clareza." />
+  <!-- Se o endereço do site mudar, troque também nas linhas abaixo -->
+  <meta property="og:url" content="https://carlospatrickds.github.io/landingpageks/" />
+  <meta property="og:image" content="https://carlospatrickds.github.io/landingpageks/cartao-link.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/png" href="logo-monograma-ks.png" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-palha: #F3EFEA;
+      --bg-card: #FAF8F5;
+      --bg-areia: #E8E0D5;
+      --accent-vinho: #6E3B4B;
+      --accent-vinho-hover: #562C39;
+      --accent-terracota: #9E5A47;
+      --text-grafite: #292B28;
+      --text-muted: #5C5F5A;
+      --border-soft: rgba(41, 43, 40, 0.12);
+      --serif: 'Cormorant Garamond', Georgia, serif;
+      --sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--sans);
+      background-color: var(--bg-palha);
+      color: var(--text-grafite);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: rgba(243, 239, 234, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 82px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-logo-horiz {
+      height: 60px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--accent-vinho);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 26px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.25s ease;
+      cursor: pointer;
+      border: none;
+      font-family: var(--sans);
+    }
+
+    .btn-primary {
+      background-color: var(--accent-vinho);
+      color: #FFFFFF;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-vinho-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      border: 1px solid var(--border-soft);
+      color: var(--text-grafite);
+      background-color: transparent;
+    }
+
+    .btn-outline:hover {
+      border-color: var(--accent-vinho);
+      color: var(--accent-vinho);
+    }
+
+    .nav-cta {
+      padding: 9px 20px;
+      font-size: 0.84rem;
+    }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: none;
+      font-size: 1.5rem;
+      color: var(--text-grafite);
+      cursor: pointer;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 68px 0 80px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 56px;
+      align-items: center;
+    }
+
+    .hero-tag {
+      display: inline-block;
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.13em;
+      color: var(--accent-terracota);
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      font-family: var(--serif);
+      font-size: clamp(2.4rem, 5vw, 3.7rem);
+      font-weight: 500;
+      line-height: 1.08;
+      margin-bottom: 20px;
+      color: var(--text-grafite);
+    }
+
+    .hero p {
+      font-size: 1.02rem;
+      color: var(--text-muted);
+      max-width: 500px;
+      margin-bottom: 30px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .hero-badges {
+      margin-top: 28px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    .hero-badges span {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .hero-badges span::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background-color: var(--accent-vinho);
+    }
+
+    .hero-image-wrap {
+      display: flex;
+      justify-content: center;
+    }
+
+    .hero-image-frame {
+      width: 100%;
+      max-width: 350px;
+      aspect-ratio: 4 / 5;
+      border-radius: 190px 190px 24px 24px;
+      overflow: hidden;
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      box-shadow: 0 18px 40px rgba(41, 43, 40, 0.06);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .hero-image-frame img.photo {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 170px 170px 16px 16px;
+    }
+
+    /* Section Base */
+    section {
+      padding: 76px 0;
+    }
+
+    .section-header {
+      max-width: 620px;
+      margin-bottom: 42px;
+    }
+
+    .section-label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--accent-vinho);
+      font-weight: 600;
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .section-title {
+      font-family: var(--serif);
+      font-size: clamp(2rem, 3.8vw, 2.75rem);
+      font-weight: 500;
+      line-height: 1.15;
+    }
+
+    /* Quote Banner */
+    .quote-section {
+      background-color: var(--bg-card);
+      border-top: 1px solid var(--border-soft);
+      border-bottom: 1px solid var(--border-soft);
+      text-align: center;
+      padding: 64px 24px;
+    }
+
+    .quote-text {
+      font-family: var(--serif);
+      font-size: clamp(1.7rem, 3.5vw, 2.45rem);
+      font-style: italic;
+      max-width: 720px;
+      margin: 0 auto 12px;
+      line-height: 1.25;
+    }
+
+    .quote-author {
+      font-size: 0.82rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent-vinho);
+      font-weight: 600;
+    }
+
+    /* Sobre */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .about-text p {
+      color: var(--text-muted);
+      margin-bottom: 16px;
+      font-size: 0.98rem;
+    }
+
+    .about-text p strong {
+      color: var(--text-grafite);
+    }
+
+    .about-visual {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: 22px;
+      padding: 40px 32px;
+      text-align: center;
+    }
+
+    .about-visual img.logo-principal {
+      width: 100%;
+      max-width: 280px;
+      margin: 0 auto 22px;
+    }
+
+    .about-visual p {
+      font-family: var(--serif);
+      font-size: 1.28rem;
+      line-height: 1.35;
+      color: var(--text-grafite);
+    }
+
+    /* Cards Grid */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: 18px;
+      padding: 30px 26px;
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(110, 59, 75, 0.35);
+    }
+
+    .card-num {
+      font-family: var(--serif);
+      font-size: 1.65rem;
+      color: var(--accent-vinho);
+      margin-bottom: 10px;
+      display: block;
+    }
+
+    .card h3 {
+      font-family: var(--serif);
+      font-size: 1.48rem;
+      font-weight: 500;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
+    /* How it works */
+    .steps-band {
+      background-color: var(--bg-areia);
+    }
+
+    /* Demands */
+    .demands-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .demands-list {
+      list-style: none;
+      display: grid;
+      gap: 14px;
+    }
+
+    .demands-list li {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: 14px;
+      padding: 16px 20px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.95rem;
+    }
+
+    .demands-list li::before {
+      content: "✦";
+      color: var(--accent-vinho);
+      font-size: 0.85rem;
+    }
+
+    /* Contact Form Section */
+    .contact-section {
+      background-color: var(--bg-card);
+      border-top: 1px solid var(--border-soft);
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 48px;
+      align-items: start;
+    }
+
+    .contact-info p {
+      color: var(--text-muted);
+      margin-bottom: 24px;
+      font-size: 0.96rem;
+    }
+
+    .info-item {
+      display: flex;
+      flex-direction: column;
+      margin-bottom: 18px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .info-label {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent-terracota);
+      font-weight: 600;
+    }
+
+    .info-value {
+      font-size: 0.98rem;
+      color: var(--text-grafite);
+      font-weight: 500;
+    }
+
+    .form-card {
+      background-color: var(--bg-palha);
+      border: 1px solid var(--border-soft);
+      border-radius: 22px;
+      padding: 36px 32px;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 16px;
+    }
+
+    .form-group.full {
+      grid-column: 1 / -1;
+    }
+
+    label {
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: var(--text-grafite);
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid rgba(41, 43, 40, 0.18);
+      background-color: #FFFFFF;
+      font-family: var(--sans);
+      font-size: 0.92rem;
+      color: var(--text-grafite);
+      transition: border-color 0.2s ease;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: var(--accent-vinho);
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 96px;
+    }
+
+    .form-note {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      margin-top: 12px;
+      text-align: center;
+    }
+
+    /* FAQ Accordion */
+    .faq-list {
+      max-width: 780px;
+      margin: 0 auto;
+      display: grid;
+      gap: 12px;
+    }
+
+    details {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: 14px;
+      padding: 18px 22px;
+    }
+
+    summary {
+      font-family: var(--serif);
+      font-size: 1.32rem;
+      font-weight: 500;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: var(--text-grafite);
+    }
+
+    summary::after {
+      content: "+";
+      font-family: var(--sans);
+      font-size: 1.2rem;
+      color: var(--accent-vinho);
+    }
+
+    details[open] summary::after {
+      content: "−";
+    }
+
+    details p {
+      margin-top: 12px;
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border-soft);
+      padding: 36px 0;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .footer-brand img {
+      height: 44px;
+      width: auto;
+    }
+
+    .footer-aviso {
+      margin-top: 24px;
+      padding-top: 20px;
+      padding-right: 72px; /* espaço para o botão flutuante do WhatsApp */
+      border-top: 1px solid var(--border-soft);
+      font-size: 0.82rem;
+    }
+
+    /* Floating WhatsApp Button */
+    .whatsapp-float {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 99;
+      background-color: #25D366;
+      color: #FFFFFF;
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 10px 24px rgba(37, 211, 102, 0.35);
+      transition: transform 0.25s ease;
+    }
+
+    .whatsapp-float:hover {
+      transform: scale(1.06);
+    }
+
+
+    /* Botão flutuante de música */
+    .music-toggle {
+      position: fixed;
+      left: 22px;
+      bottom: 22px;
+      z-index: 99;
+      background-color: var(--bg-card);
+      color: var(--accent-vinho);
+      border: 1px solid var(--border-soft);
+      padding: 10px 16px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--sans);
+      font-size: 0.8rem;
+      font-weight: 500;
+      cursor: pointer;
+      box-shadow: 0 8px 20px rgba(41, 43, 40, 0.08);
+      transition: all 0.25s ease;
+    }
+
+    .music-toggle:hover {
+      border-color: var(--accent-vinho);
+      transform: translateY(-1px);
+    }
+
+    .music-toggle.playing {
+      background-color: var(--accent-vinho);
+      color: #FFFFFF;
+      border-color: var(--accent-vinho);
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .footer-aviso {
+        padding-right: 0;
+      }
+    }
+
+    @media (max-width: 860px) {
+      .hero-grid,
+      .about-grid,
+      .demands-grid,
+      .contact-grid,
+      .cards-grid,
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-image-wrap {
+        order: -1;
+      }
+
+      .hero-image-frame {
+        max-width: 270px;
+      }
+
+      .brand-logo-horiz {
+        height: 54px;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 82px;
+        left: 0;
+        right: 0;
+        background-color: var(--bg-palha);
+        border-bottom: 1px solid var(--border-soft);
+        flex-direction: column;
+        padding: 24px;
+        gap: 16px;
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .form-card {
+        padding: 26px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav">
+      <a href="#inicio" class="brand" aria-label="Kariny Silva - Início">
+        <img src="logo-horizontal.svg" alt="Kariny Silva | Psicóloga Clínica — CRP-PE 02/26089" class="brand-logo-horiz" />
+      </a>
+
+      <button class="menu-toggle" aria-label="Abrir menu" onclick="document.querySelector('.nav-links').classList.toggle('active')">
+        ☰
+      </button>
+
+      <nav class="nav-links">
+        <a href="#sobre">Sobre</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#faq">Dúvidas</a>
+        <a href="#contato" class="btn btn-primary nav-cta">Agendar sessão</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-tag">Terapia Cognitivo-Comportamental (TCC)</span>
+          <h1>Terapia on-line para lidar com a ansiedade e as emoções com mais clareza.</h1>
+          <p>
+            Psicoterapia on-line para adolescentes e adultos que desejam compreender suas emoções, lidar com a ansiedade e construir uma vida mais consciente e alinhada aos seus valores.
+          </p>
+          <div class="hero-actions">
+            <a href="#contato" class="btn btn-primary">Solicitar agendamento</a>
+            <a href="#sobre" class="btn btn-outline">Conhecer minha abordagem</a>
+          </div>
+          <div class="hero-badges">
+            <span>Atendimento 100% On-line</span>
+            <span>Adolescentes e Adultos</span>
+            <span>CRP-PE 02/26089</span>
+          </div>
+        </div>
+
+        <div class="hero-image-wrap">
+          <div class="hero-image-frame">
+            <!-- Quando tiver a foto da Kariny, salve como foto-kariny.jpg na mesma pasta -->
+            <img src="kariny-retrato.jpg" alt="Kariny Silva, Psicóloga Clínica" class="photo" onerror="this.src='logo-principal.png'; this.style.objectFit='contain'; this.style.borderRadius='0';" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Citação -->
+    <div class="quote-section">
+      <div class="container">
+        <p class="quote-text">“Quem olha para fora sonha, quem olha para dentro desperta.”</p>
+        <span class="quote-author">Carl Jung</span>
+      </div>
+    </div>
+
+    <!-- Sobre -->
+    <section id="sobre">
+      <div class="container about-grid">
+        <div class="about-text">
+          <span class="section-label">Sobre mim</span>
+          <h2 class="section-title" style="margin-bottom: 18px;">Olá, eu sou a Kariny Silva.</h2>
+          <p>
+            Sou <strong>psicóloga clínica (CRP-PE 02/26089)</strong> e atuo na abordagem da <strong>Terapia Cognitivo-Comportamental (TCC)</strong>, acompanhando adolescentes e adultos em atendimentos on-line.
+          </p>
+          <p>
+            Meu trabalho integra <strong>ciência e prática</strong>, oferecendo reflexões e ferramentas concretas para que você possa viver de forma mais consciente, alinhada aos seus valores e objetivos.
+          </p>
+          <p>
+            Quando olhamos para dentro, começamos a compreender nossas emoções, identificar padrões de pensamento e comportamento e, principalmente, entender quem realmente somos.
+          </p>
+        </div>
+
+        <div class="about-visual">
+          <span class="logo-luz"><img src="logo-principal.png" alt="Logo principal Kariny Silva Psicóloga Clínica" class="logo-principal" /><img src="logo-luz.svg" alt="" aria-hidden="true" class="luz" /></span>
+          <p>“Esse processo não é linear, mas é transformador. É como abrir uma porta para um universo interno repleto de possibilidades.”</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Como funciona -->
+    <section id="como-funciona" class="steps-band">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Passo a passo</span>
+          <h2 class="section-title">Como funciona o atendimento on-line</h2>
+        </div>
+
+        <div class="cards-grid">
+          <article class="card">
+            <span class="card-num">01</span>
+            <h3>Primeiro contato</h3>
+            <p>Você preenche o formulário abaixo ou me chama no WhatsApp para alinharmos o melhor dia e horário para sua rotina.</p>
+          </article>
+
+          <article class="card">
+            <span class="card-num">02</span>
+            <h3>Sessão acolhedora</h3>
+            <p>As sessões acontecem por videochamada em um ambiente totalmente sigiloso, onde você pode se conectar do conforto da sua casa.</p>
+          </article>
+
+          <article class="card">
+            <span class="card-num">03</span>
+            <h3>Plano terapêutico</h3>
+            <p>Com base na TCC, construímos juntos estratégias práticas e reflexões para promover autonomia emocional e bem-estar no dia a dia.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Demandas -->
+    <section>
+      <div class="container demands-grid">
+        <div>
+          <span class="section-label">Áreas de atuação</span>
+          <h2 class="section-title" style="margin-bottom: 14px;">Como a psicoterapia pode te ajudar</h2>
+          <p style="color: var(--text-muted); font-size: 0.96rem;">
+            Acompanhamento focado em <strong>adolescentes e adultos</strong> que buscam mais equilíbrio, clareza e segurança emocional.
+          </p>
+        </div>
+
+        <ul class="demands-list">
+          <li>Manejo da ansiedade e preocupações excessivas</li>
+          <li>Acompanhamento para quadros de depressão e desânimo</li>
+          <li>Autoconhecimento e construção de relações mais saudáveis</li>
+          <li>Tomada de decisões alinhadas aos seus valores e objetivos</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Formulário de Contato / Pré-Agendamento -->
+    <section id="contato" class="contact-section">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="section-label">Contato & Agendamento</span>
+          <h2 class="section-title" style="margin-bottom: 16px;">Vamos dar o primeiro passo?</h2>
+          <p>
+            Preencha o formulário com suas informações. Ao enviar, abrirei uma conversa já preenchida no meu WhatsApp para combinarmos seu horário e tirar qualquer dúvida.
+          </p>
+
+          <div class="info-item">
+            <span class="info-label">WhatsApp</span>
+            <a href="https://wa.me/5581996460834" target="_blank" rel="noopener" class="info-value">(81) 99646-0834</a>
+          </div>
+
+          <div class="info-item">
+            <span class="info-label">Instagram</span>
+            <a href="https://www.instagram.com/psi_kskariny/" target="_blank" rel="noopener" class="info-value">@psi_kskariny</a>
+          </div>
+
+          <div class="info-item">
+            <span class="info-label">Modalidade</span>
+            <span class="info-value">Atendimento 100% On-line · CRP-PE 02/26089</span>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <form id="agendamentoForm">
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="nome">Seu nome *</label>
+                <input type="text" id="nome" name="nome" placeholder="Ex: Maria Clara" required />
+              </div>
+
+              <div class="form-group">
+                <label for="telefone">WhatsApp para contato *</label>
+                <input type="tel" id="telefone" name="telefone" placeholder="(81) 99999-9999" required />
+              </div>
+
+              <div class="form-group">
+                <label for="publico">O atendimento é para:</label>
+                <select id="publico" name="publico">
+                  <option value="Adulto (para mim)">Adulto (para mim)</option>
+                  <option value="Adolescente">Adolescente</option>
+                  <option value="Apenas tirar dúvidas">Quero apenas tirar dúvidas</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="turno">Preferência de turno</label>
+                <select id="turno" name="turno">
+                  <option value="Manhã">Manhã</option>
+                  <option value="Tarde">Tarde</option>
+                  <option value="Noite">Noite</option>
+                  <option value="Flexível">Flexível / A combinar</option>
+                </select>
+              </div>
+
+              <div class="form-group full">
+                <label for="mensagem">Como posso te ajudar? (opcional)</label>
+                <textarea id="mensagem" name="mensagem" placeholder="Se quiser, conte brevemente o que motivou sua busca pela terapia neste momento..."></textarea>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">
+              Enviar pelo WhatsApp
+            </button>
+            <p class="form-note">Suas informações são enviadas diretamente para o WhatsApp profissional de Kariny Silva. Evite escrever detalhes sensíveis neste formulário; conversamos com sigilo no atendimento.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="container">
+        <div class="section-header" style="margin: 0 auto 38px; text-align: center;">
+          <span class="section-label">Dúvidas frequentes</span>
+          <h2 class="section-title">Perguntas comuns antes de começar</h2>
+        </div>
+
+        <div class="faq-list">
+          <details>
+            <summary>A terapia on-line funciona tão bem quanto a presencial?</summary>
+            <p>Sim. A psicoterapia on-line segue as mesmas diretrizes éticas e de sigilo do atendimento presencial, oferecendo a praticidade de realizar a sessão de onde você estiver, pelo celular ou computador.</p>
+          </details>
+
+          <details>
+            <summary>Qual é a duração e a frequência das sessões?</summary>
+            <p>As sessões têm duração média de 50 minutos e, geralmente, acontecem uma vez por semana — podendo ser ajustadas conforme a necessidade de cada processo terapêutico.</p>
+          </details>
+
+          <details>
+            <summary>Quais são os valores e a disponibilidade de horários?</summary>
+            <p>Basta preencher o formulário acima ou clicar no botão do WhatsApp. Os valores são a combinar, conforme a frequência e o formato do acompanhamento. Pelo WhatsApp, informo os horários disponíveis e combinamos o que faz sentido para o seu momento.</p>
+          </details>
+
+          <details>
+            <summary>Atende adolescentes? Precisa de responsável?</summary>
+            <p>Sim, atendo adolescentes. O processo envolve a participação e o consentimento dos responsáveis, conforme as diretrizes éticas da profissão, sempre preservando o espaço de escuta do adolescente.</p>
+          </details>
+
+          <details>
+            <summary>Posso remarcar ou cancelar uma sessão?</summary>
+            <p>Pode. Imprevistos acontecem: basta avisar com antecedência pelo WhatsApp e combinamos um novo horário, respeitando as regras combinadas no início do acompanhamento.</p>
+          </details>
+
+          <details>
+            <summary>Você emite recibo para reembolso do plano de saúde?</summary>
+            <p>Sim, emito recibo do atendimento. A possibilidade e as regras de reembolso dependem do seu plano; vale confirmar diretamente com a operadora.</p>
+          </details>
+
+          <details>
+            <summary>O atendimento é sigiloso?</summary>
+            <p>Sim. O sigilo profissional é um pilar da psicoterapia, conforme o Código de Ética do Psicólogo, com as exceções previstas em lei para situações de risco.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="logo-monograma-ks.png" alt="Monograma KS" />
+        <div>
+          <strong>Kariny Silva</strong> — Psicóloga Clínica · CRP-PE 02/26089
+        </div>
+      </div>
+      <div>
+        Terapia Cognitivo-Comportamental (TCC) · Atendimento On-line · <a href="https://www.instagram.com/psi_kskariny/" target="_blank" rel="noopener" style="text-decoration: underline;">@psi_kskariny</a>
+      </div>
+    </div>
+    <div class="container">
+      <p class="footer-aviso">Este site não é um canal de urgência. Em situação de crise, ligue <strong>188</strong> (CVV, gratuito e 24h) ou procure o serviço de emergência mais próximo.</p>
+    </div>
+  </footer>
+
+
+  <!-- Música ambiente (Play/Pause) -->
+  
+
+  
+
+  <!-- Botão Flutuante WhatsApp -->
+  <a href="https://wa.me/5581996460834?text=Ol%C3%A1%2C%20Kariny!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20a%20terapia%20on-line." target="_blank" rel="noopener" class="whatsapp-float" aria-label="Conversar no WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2ZM12.05 20.16C10.57 20.16 9.12 19.76 7.85 19.01L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 14.99 3.8 13.47 3.8 11.91C3.8 7.37 7.5 3.67 12.05 3.67C14.25 3.67 16.32 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.16 12.05 20.16ZM16.57 13.99C16.32 13.87 15.1 13.27 14.87 13.18C14.64 13.1 14.47 13.06 14.31 13.3C14.14 13.55 13.67 14.11 13.53 14.27C13.39 14.44 13.24 14.46 12.99 14.33C12.74 14.21 11.94 13.95 11 13.11C10.26 12.45 9.76 11.64 9.62 11.39C9.48 11.14 9.6 11.01 9.73 10.88C9.84 10.77 9.98 10.59 10.1 10.45C10.22 10.3 10.27 10.2 10.35 10.03C10.43 9.87 10.39 9.72 10.33 9.6C10.27 9.48 9.77 8.26 9.57 7.77C9.37 7.29 9.17 7.36 9.01 7.35C8.87 7.34 8.7 7.34 8.54 7.34C8.37 7.34 8.1 7.4 7.87 7.65C7.64 7.9 7 8.5 7 9.72C7 10.94 7.89 12.12 8.01 12.28C8.13 12.45 9.76 14.95 12.25 16.03C12.84 16.29 13.31 16.44 13.67 16.56C14.27 16.75 14.81 16.72 15.24 16.66C15.72 16.59 16.72 16.06 16.92 15.48C17.13 14.9 17.13 14.4 17.07 14.3C17.01 14.19 16.82 14.12 16.57 13.99Z"/>
+    </svg>
+  </a>
+
+  <script>
+    document.getElementById('agendamentoForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const nome = document.getElementById('nome').value.trim();
+      const telefone = document.getElementById('telefone').value.trim();
+      const publico = document.getElementById('publico').value;
+      const turno = document.getElementById('turno').value;
+      const mensagem = document.getElementById('mensagem').value.trim();
+
+      let texto = `Olá, Kariny! Meu nome é *${nome}*.\n`;
+      texto += `• Contato: ${telefone}\n`;
+      texto += `• Atendimento: ${publico}\n`;
+      texto += `• Preferência de turno: ${turno}\n`;
+      if (mensagem) {
+        texto += `• Mensagem: ${mensagem}\n`;
+      }
+      texto += `\nGostaria de saber mais sobre horários disponíveis para a terapia on-line.`;
+
+      const url = `https://wa.me/5581996460834?text=${encodeURIComponent(texto)}`;
+      window.open(url, '_blank');
+    });
+
+    // Fecha o menu do celular ao tocar em um item
+    document.querySelectorAll('.nav-links a').forEach((link) => {
+      link.addEventListener('click', () => {
+        document.querySelector('.nav-links').classList.remove('active');
+      });
+    });
+
+    const bgMusic = document.getElementById('bgMusic');
+    const musicBtn = document.getElementById('musicBtn');
+    const musicLabel = document.getElementById('musicLabel');
+    // Só ativa a música se o player e o botão existirem na página
+    if (bgMusic && musicBtn) {
+    bgMusic.volume = 0.22; // Volume suave (22%)
+
+    musicBtn.addEventListener('click', () => {
+      if (bgMusic.paused) {
+        bgMusic.play().then(() => {
+          musicLabel.textContent = 'Pausar som';
+          musicBtn.classList.add('playing');
+        }).catch(() => {});
+      } else {
+        bgMusic.pause();
+        musicLabel.textContent = 'Som ambiente';
+        musicBtn.classList.remove('playing');
+      }
+    });
+    }
+
+  </script>
+<a class="cta-mobile" href="https://wa.me/5581996460834?text=Ol%C3%A1%2C%20Kariny!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20a%20terapia%20on-line." target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+  <style>
+    .cta-mobile{display:none}
+    @media (max-width:768px){
+      .cta-mobile{display:flex;position:fixed;left:16px;right:16px;bottom:16px;z-index:120;align-items:center;justify-content:center;padding:15px 20px;border-radius:999px;background:#6E3B4B;color:#fff;font-weight:600;box-shadow:0 10px 28px rgba(0,0,0,.22)}
+      .whatsapp-float{display:none !important}
+      body{padding-bottom:84px}
+    }
+  </style>
+
+  <style>
+    /* Luz que percorre o traço da logo (logo-luz.svg fica por cima da imagem original) */
+    .logo-luz{position:relative;display:block;max-width:280px;margin:0 auto 22px}
+    .about-visual .logo-luz img.logo-principal{display:block;margin:0}
+    .logo-luz .luz{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+  </style>
+</body>
+</html>
